@@ -1,0 +1,19 @@
+AI Buddy enclosure — printing and assembly
+
+Open “AI Buddy - print plate.3mf” as a project in PrusaSlicer to load the two shells, their orientations, support settings and painted support blockers. The layout assumes a 250 × 210 mm bed. Select your printer and filament profile and check the layer preview before printing. For a smaller bed, move one shell to a separate plate. Each shell occupies approximately 110 × 138 mm before skirt or support margins. The individual STLs are already seam-down and use millimetres. STL files carry geometry only.
+
+Printing and support removal
+
+• The project assumes PLA, a 0.4 mm nozzle, 0.20 mm layers and four perimeters. Both flat mating faces sit on the bed. The side view in the preview deliberately separates the halves to show the joint.
+• The starting setup uses build-plate-only organic supports, a 0.22 mm top contact gap, 0.40 mm XY separation and two interface layers. Painted blockers protect the side slots, speaker perforations, rear grille bars, bottom outlets and screw bores. The wider rear grille frame and centre spine can accept support contacts.
+• Inspect the support interface layers around the vents in the slicer preview. Keep the branches accessible from the open head or body cavity. If a different printer profile places a branch through a vent, block that contact and slice again. See the Prusa Knowledge Base support material guide at https://help.prusa3d.com/article/support-material_1698.
+• Let the part and bed cool. Hold the shell by its thick mating rim. From the open cavity, snip each support trunk into short sections and peel the interface sideways in small pieces. Cut a stubborn contact individually. Levering a tool on a grille bar or pulling a whole support tree through a slot can snap the bar.
+
+Assembly
+
+• Use four nominal M2 × 6 mm pan-head thread-forming screws for plastic, measured under the head. Use a head smaller than the 5.0 mm entry well and a slim driver that fits the well. The upper pair sits below the rear head grille. The lower pair flanks the rear USB-C opening.
+• Bring the front and rear together along the flat side joint. Align the crown, stepped ears and base by hand. Guide the screws into the rear wells with a magnetic driver. Start all four by hand, then tighten diagonally just until the faces meet.
+• Each screw passes through a 2.4 mm clearance hole and bears on a flat seat 2.3 mm behind the joint. Nominal front engagement is 3.7 mm in a 1.7 mm diameter, 6 mm deep pilot. Printed hole size varies with material and extrusion. If a screw needs appreciable force to start, check its pilot before tightening.
+• The two shells include the base, ear reliefs, recessed crown, fixed ribbed collar and integral front grille. Separating the shells exposes both cavities. Interior mounting positions are provisional pending hardware measurements.
+
+The nominal envelope is 110 × 90 × 138 mm. Each side cooling slot ends in a 1 mm radius and has 3.2 mm of solid material between its end and the mating face. The joint is flush when assembled. Adjacent slot rows have 3 mm of material between them. Screw fit, support release and vent strength require a physical print to qualify.

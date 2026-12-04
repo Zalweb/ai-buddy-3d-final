@@ -1,0 +1,40 @@
+﻿AI BUDDY ENCLOSURE | CAD VERIFICATION
+1 December 2026
+Files examined: AI Buddy Enclosure.FCStd and AI Buddy Enclosure.step
+References: the four PNGs in References. Linear dimensions in mm.
+Drawing tolerance: +/-0.20 unless specified. Z=0 is the underside of the base.
+
+RESULT
+The head, body and overall envelopes pass. The saved model is suitable for visual review. Several named features differ from the dimension table, one port is partly obstructed, and the head assembly lacks positive retention.
+
+ENVELOPES AND OPENINGS
+Feature                     Drawing                  Saved model / assessment
+Overall W x D x H           110 x 90 x 138           109.98 x 89.99 x 138.00. Pass.
+Body W x D x H              110 x 90 x 60            109.98 x 89.99 x 60.00 including base and grilles. Pass.
+Head W x D x H              100 x 85 x 70            100.00 x 85.00 x 70.00 including crown and ears. Pass.
+Neck diameter x H           30 x 8                   Height 8.00. Flange diameter 48.00, ribs 36.40, rib roots 35.20, bore 24.80. No diameter 30 journal.
+Camera bore                 Diameter 9               Diameter 9.00. Pass. Outer bezel diameter 12.40.
+OLED opening                28 x 17                  28.00 x 17.00, corner radius 0.70. Pass.
+Camera to OLED top          18.50 in front detail    Camera axis Z115.50 and OLED upper edge Z100.50 give 15.00. Difference 3.50 if taken from the camera axis as drawn.
+USB-C                       12 x 4.50                Outer profile 12.00 x 4.50 at Z12.00. Lower edge Z9.75. A depth probe at X0/Z10.00 hit 0.38 of residual wall. The central passage clears above about Z10.52. Functional opening fails.
+USB-C outer surround        8.00 H in detail C       A separate raised surround of this height is absent.
+Front speaker grille        Diameter 36              Housing seat 36.00, curved insert 35.56. Radial gap 0.22.
+Speaker perforations        19 holes, diameter 2.50  41 holes, diameter 2.50. Diameter passes. Count differs from the written callout. The illustrated grille is denser.
+Rear head vents             7 rows, 44 x 2.20        7 paired rows, 1.90 centre web. Six rows have two 22.00 x 2.45 openings spanning 45.90. Top row has two 9.00 x 2.45 openings spanning 19.90. Long-to-long pitch 6.00, clear gap 3.55. Last pitch 5.00, clear gap 2.55. Drawing gives 4.00 spacing without a datum. Paired arrangement and short top row follow the rear close-up.
+Body side vents             3/side, 50 x 2.00        5/side, 40.00 x 2.00. Pitch 5.00, clear gap 3.00. Drawing gives 4.00 spacing. Five rows agree with the side close-up.
+Bottom vents                Five illustrated         Five slots, 38 x 2, pitch 6.00. Count matches. No dimensions specified for these slots.
+
+STRUCTURE AND CONSTRUCTION
+- Each of the 11 native objects contains one valid solid. The STEP reimport also contains 11 valid solids. Pairwise native solid intersections showed no overlap above 0.001 cubic mm. Clearance or zero overlap alone does not secure a joint.
+- The crown recess, separate faceplate and rear hood, two stepped ear covers, ribbed collar, curved body inserts, base plate and rear port are present. The right shoulder has a perforated panel with 27 holes of diameter 2.26. The opposite shoulder carries the control pad and a diameter 5 port. The blueprint shows perforations in both side views. The transparent reference shows controls on one flank.
+- Section checks found 2.50 wall at the rear equators of head and body. Of 48 sampled body paths normal to the nominal outer surface, material depth ranged from 2.46 to 2.50. The same test on 38 retained rear-head paths gave 1.94 to 2.50, including paths near trimmed features. The base plate measures 2.00 at an outer sample and 3.00 at an inner sample. These are spot checks, not a global minimum-thickness certification.
+- Four base screw positions exist at X +/-25 and Y +/-16. Plate clearance holes are diameter 2.30 with diameter 4.40 x 1.00 counterbores. Housing pilot holes are diameter 1.80 through 4.00-thick tabs. This accounts for four fastening positions in the drawing's four-to-six M2 x 6 callout. Thread formation and printed screw fit are untested.
+- Four PCB posts have diameter 5.40 and diameter 2.00 bores, versus diameter 3.00 x 8.00 in the drawing. The posts reach Z10.70. Their exposed rise from the central Z3.00 deck is 7.70. Four faceplate posts have diameter 4.80 with diameter 1.90 bores. The drawing also labels diameter 3.00 head bosses. No module mounting pattern or press fit has been qualified.
+- The speaker grille rests on a ledge. Its diameter 36 seat is an enclosure opening. Positive retention of a diameter 36 speaker is unresolved.
+- The crown has a locating skirt and the inserts have backing ledges. The faceplate seam, ear covers, crown and neck have no complete screw, latch or spindle retention system. Nominal measured closest gaps to the rear hood are 0.238 at the faceplate, 0.060 at the crown and 0.019 at an ear. These are CAD gaps. They do not establish a printable or rotating fit.
+- A cable passage runs through the collar. The rotating MG90S coupling, servo support and elevated internal carrier seen in the transparent view are absent. The saved model currently defines the exterior enclosure and provisional mounting geometry.
+- The drawing's 0.30-0.50 press-fit clearance for component interfaces cannot be checked without component mating geometry. The R2-R5 exterior edge treatment is not applied consistently. The model includes chamfered and sharp lip transitions. PLA is a suggested fabrication material, not a geometric property or a tested print.
+- Undimensioned silhouettes, curvature, seams and ear/crown relief can be compared visually. The reference images supply no exact radii or section profiles for many of these features.
+
+METHOD
+Reopened the native CAD, measured group bounding boxes, inspected planar and cylindrical faces, checked solid validity, tested pairwise intersections, probed the port and sampled wall sections. Cross-checked patterns and construction details against the generator, blueprint and reference views. Measurements describe the saved geometry. No model changes, hardware fit check, load test or print trial were performed.
